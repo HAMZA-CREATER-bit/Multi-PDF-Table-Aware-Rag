@@ -1,0 +1,8 @@
+
+langchain
+langchain-community
+langchain-huggingface
+langchain-deepseek
+faiss-cpu
+camelot-py[cv]
+pandas
